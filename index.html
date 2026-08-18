@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LUXE HAMPERS | Premium Gift Hampers</title>
+  <meta name="description" content="Premium gift hampers for birthdays, anniversaries and every special occasion.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --dark: #17120f;
+      --cream: #faf6f0;
+      --white: #fff;
+      --gold: #b88a45;
+      --gold-light: #d8b477;
+      --muted: #756d66;
+      --border: #e9e0d6;
+      --soft: #f3ece4;
+      --shadow: 0 18px 50px rgba(23,18,15,.10);
+      --radius: 22px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: auto;
+    }
+
+    /* ================= HEADER ================= */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(233,224,214,.8);
+    }
+
+    .nav {
+      height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      font-family: "Playfair Display", serif;
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      transition: .25s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .icon-btn {
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--border);
+      background: white;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .menu-btn {
+      display: none;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero {
+      min-height: 680px;
+      background:
+        linear-gradient(90deg, rgba(23,18,15,.80), rgba(23,18,15,.18)),
+        url("https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 670px;
+      padding: 90px 0;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(48px, 7vw, 82px);
+      line-height: 1.02;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero p {
+      max-width: 570px;
+      color: rgba(255,255,255,.82);
+      font-size: 17px;
+      margin-bottom: 34px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 50px;
+      padding: 0 25px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #9e7338;
+      transform: translateY(-2px);
+    }
+
+    .btn-light {
+      background: white;
+      color: var(--dark);
+    }
+
+    .btn-light:hover {
+      background: #f4eee8;
+      transform: translateY(-2px);
+    }
+
+    /* ================= FEATURES ================= */
+
+    .features {
+      background: var(--dark);
+      color: white;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .feature {
+      padding: 28px 20px;
+      text-align: center;
+      border-right: 1px solid rgba(255,255,255,.1);
+    }
+
+    .feature:last-child {
+      border-right: 0;
+    }
+
+    .feature-icon {
+      font-size: 25px;
+      margin-bottom: 8px;
+    }
+
+    .feature h3 {
+      font-size: 14px;
+      margin-bottom: 3px;
+    }
+
+    .feature p {
+      color: #bcb5af;
+      font-size: 12px;
+    }
+
+    /* ================= SECTIONS ================= */
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 45px;
+    }
+
+    .section-head .eyebrow {
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+    }
+
+    /* ================= CATEGORIES ================= */
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .category {
+      position: relative;
+      height: 330px;
+      overflow: hidden;
+      border-radius: var(--radius);
+      color: white;
+    }
+
+    .category img {
+      height: 100%;
+      object-fit: cover;
+      transition: .5s;
+    }
+
+    .category:hover img {
+      transform: scale(1.06);
+    }
+
+    .category::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent 35%, rgba(0,0,0,.78));
+    }
+
+    .category-content {
+      position: absolute;
+      z-index: 2;
+      bottom: 24px;
+      left: 24px;
+    }
+
+    .category-content h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 25px;
+    }
+
+    .category-content p {
+      font-size: 13px;
+      color: rgba(255,255,255,.8);
+    }
+
+    /* ================= PRODUCTS ================= */
+
+    .products-section {
+      background: var(--cream);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .product-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: .3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .product-image {
+      height: 300px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .product-image img {
+      height: 100%;
+      object-fit: cover;
+      transition: .5s;
+    }
+
+    .product-card:hover .product-image img {
+      transform: scale(1.05);
+    }
+
+    .badge {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background: var(--dark);
+      color: white;
+      padding: 6px 11px;
+      border-radius: 50px;
+      font-size: 11px;
+      font-weight: 700;
+      z-index: 2;
+    }
+
+    .product-info {
+      padding: 21px;
+    }
+
+    .product-info h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 23px;
+      margin-bottom: 5px;
+    }
+
+    .product-info p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+
+    .product-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .small-btn {
+      border: 0;
+      background: var(--dark);
+      color: white;
+      border-radius: 50px;
+      padding: 10px 16px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+      transition: .25s;
+    }
+
+    .small-btn:hover {
+      background: var(--gold);
+    }
+
+    /* ================= STORY ================= */
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 70px;
+    }
+
+    .story-image {
+      height: 570px;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .story-image img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .story-content .eyebrow {
+      color: var(--gold);
+    }
+
+    .story-content h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(38px, 5vw, 56px);
+      line-height: 1.12;
+      margin-bottom: 20px;
+    }
+
+    .story-content > p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .checks {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .check {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .check span {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--soft);
+      color: var(--gold);
+    }
+
+    /* ================= REVIEWS ================= */
+
+    .reviews {
+      background: var(--cream);
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .review {
+      background: white;
+      padding: 30px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 3px;
+      margin-bottom: 16px;
+    }
+
+    .review p {
+      color: #5f5852;
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+
+    .customer {
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .customer span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 400;
+    }
+
+    /* ================= CTA ================= */
+
+    .cta {
+      padding: 90px 0;
+    }
+
+    .cta-box {
+      background:
+        linear-gradient(100deg, rgba(23,18,15,.92), rgba(23,18,15,.55)),
+        url("https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=1600&q=85")
+        center/cover;
+      border-radius: 30px;
+      padding: 80px 50px;
+      text-align: center;
+      color: white;
+    }
+
+    .cta-box h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(35px, 5vw, 55px);
+      margin-bottom: 12px;
+    }
+
+    .cta-box p {
+      color: #d5cfca;
+      max-width: 550px;
+      margin: 0 auto 28px;
+    }
+
+    /* ================= NEWSLETTER ================= */
+
+    .newsletter {
+      padding: 70px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .newsletter-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .newsletter h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 34px;
+    }
+
+    .newsletter p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      width: min(440px, 100%);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 5px;
+    }
+
+    .newsletter-form input {
+      min-width: 0;
+      flex: 1;
+      border: 0;
+      outline: 0;
+      padding: 0 17px;
+      font: inherit;
+    }
+
+    /* ================= FOOTER ================= */
+
+    footer {
+      background: var(--dark);
+      color: white;
+      padding: 65px 0 25px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 50px;
+    }
+
+    .footer-brand p {
+      color: #aaa29c;
+      max-width: 330px;
+      font-size: 13px;
+      margin-top: 15px;
+    }
+
+    .footer-title {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      color: #aaa29c;
+      font-size: 13px;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 22px;
+      color: #817a75;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* ================= TELEGRAM ================= */
+
+    .telegram {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #229ED9;
+      color: white;
+      font-size: 28px;
+      box-shadow: 0 12px 30px rgba(0,0,0,.22);
+      z-index: 999;
+      transition: .25s;
+    }
+
+    .telegram:hover {
+      transform: translateY(-5px) scale(1.05);
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media (max-width: 900px) {
+
+      .nav-links {
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        border-bottom: 1px solid var(--border);
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: grid;
+      }
+
+      .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .feature:nth-child(2) {
+        border-right: 0;
+      }
+
+      .feature:nth-child(-n+2) {
+        border-bottom: 1px solid rgba(255,255,255,.1);
+      }
+
+      .story-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .story-image {
+        height: 450px;
+      }
+
+      .newsletter-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 650px) {
+
+      section {
+        padding: 65px 0;
+      }
+
+      .hero {
+        min-height: 620px;
+      }
+
+      .hero h1 {
+        font-size: 49px;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .category-grid,
+      .product-grid,
+      .review-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .category {
+        height: 300px;
+      }
+
+      .product-image {
+        height: 330px;
+      }
+
+      .story-image {
+        height: 380px;
+      }
+
+      .cta-box {
+        padding: 60px 22px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .copyright {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+
+  <header>
+
+    <div class="container nav">
+
+      <a href="#home" class="logo">
+        LUXE <span>HAMPERS</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+
+      <div class="nav-actions">
+
+        <a
+          class="icon-btn"
+          href="https://t.me/best_hamper_Gifts"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Telegram"
+        >
+          ✈
+        </a>
+
+        <button
+          class="icon-btn menu-btn"
+          id="menuBtn"
+          aria-label="Open Menu"
+        >
+          ☰
+        </button>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <!-- ================= HERO ================= -->
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="container">
+
+        <div class="hero-content">
+
+          <div class="eyebrow">
+            Curated With Love
+          </div>
+
+          <h1>
+            Gifts That Make
+            <span>Moments Memorable.</span>
+          </h1>
+
+          <p>
+            Thoughtfully curated premium hampers for the
+            people who make your world special. Beautifully
+            packed, personally chosen and delivered with love.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a href="#shop" class="btn btn-primary">
+              Explore Hampers →
+            </a>
+
+            <a href="#categories" class="btn btn-light">
+              View Collections
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= FEATURES ================= -->
+
+    <div class="features">
+
+      <div class="container feature-grid">
+
+        <div class="feature">
+          <div class="feature-icon">🎁</div>
+          <h3>Premium Packaging</h3>
+          <p>Beautifully packed gifts</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">✨</div>
+          <h3>Curated With Love</h3>
+          <p>Thoughtfully selected items</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">🚚</div>
+          <h3>Fast Delivery</h3>
+          <p>Delivered with care</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">💝</div>
+          <h3>Custom Hampers</h3>
+          <p>Make it truly personal</p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section id="categories">
+
+      <div class="container">
+
+        <div class="section-head">
+
+          <div class="eyebrow">
+            Shop By Occasion
+          </div>
+
+          <h2>
+            Find the perfect gift
+            for every moment.
+          </h2>
+
+          <p>
+            From celebrations to simple “thinking of you”
+            moments, discover a hamper made for it.
+          </p>
+
+        </div>
+
+
+        <div class="category-grid">
+
+          <a href="#shop" class="category">
+
+            <img
+              src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=900&q=80"
+              alt="Birthday Hampers"
+            >
+
+            <div class="category-content">
+              <h3>Birthday</h3>
+              <p>Make their day unforgettable</p>
+            </div>
+
+          </a>
+
+
+          <a href="#shop" class="category">
+
+            <img
+              src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=900&q=80"
+              alt="Anniversary Hampers"
+            >
+
+            <div class="category-content">
+              <h3>Anniversary</h3>
+              <p>Celebrate your beautiful journey</p>
+            </div>
+
+          </a>
+
+
+          <a href="#shop" class="category">
+
+            <img
+              src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80"
+              alt="Luxury Hampers"
+            >
+
+            <div class="category-content">
+              <h3>Luxury</h3>
+              <p>For moments worth celebrating</p>
+            </div>
+
+          </a>
+
+
+          <a href="#shop" class="category">
+
+            <img
+              src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+              alt="Personalized Hampers"
+            >
+
+            <div class="category-content">
+              <h3>Personalized</h3>
+              <p>Create something truly special</p>
+            </div>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products-section" id="shop">
+
+      <div class="container">
+
+        <div class="section-head">
+
+          <div class="eyebrow">
+            Our Collection
+          </div>
+
+          <h2>
+            Bestselling Hampers
+         
