@@ -5,23 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>LUXE HAMPERS | Premium Gift Hampers</title>
-  <meta name="description" content="Premium gift hampers for birthdays, anniversaries and every special occasion.">
+
+  <meta
+    name="description"
+    content="Premium gift hampers beautifully curated for every special occasion."
+  >
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
 
   <style>
+
     :root {
       --dark: #17120f;
       --cream: #faf6f0;
-      --white: #fff;
-      --gold: #b88a45;
-      --gold-light: #d8b477;
+      --white: #ffffff;
+      --gold: #c6923e;
+      --gold-light: #e0bb7b;
       --muted: #756d66;
       --border: #e9e0d6;
-      --soft: #f3ece4;
-      --shadow: 0 18px 50px rgba(23,18,15,.10);
+      --telegram: #229ED9;
+      --telegram-dark: #168dcc;
+      --shadow: 0 18px 50px rgba(23,18,15,.12);
       --radius: 22px;
     }
 
@@ -38,8 +48,9 @@
     body {
       font-family: "DM Sans", sans-serif;
       color: var(--dark);
-      background: var(--white);
+      background: #fff;
       line-height: 1.6;
+      overflow-x: hidden;
     }
 
     a {
@@ -52,8 +63,9 @@
       display: block;
     }
 
-    button {
-      font: inherit;
+    button,
+    input {
+      font-family: inherit;
     }
 
     .container {
@@ -61,14 +73,15 @@
       margin: auto;
     }
 
+
     /* ================= HEADER ================= */
 
     header {
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(255,255,255,.94);
-      backdrop-filter: blur(14px);
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(15px);
       border-bottom: 1px solid rgba(233,224,214,.8);
     }
 
@@ -77,14 +90,15 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 25px;
+      gap: 20px;
     }
 
     .logo {
       font-family: "Playfair Display", serif;
-      font-size: 25px;
+      font-size: 26px;
       font-weight: 700;
       letter-spacing: 1px;
+      white-space: nowrap;
     }
 
     .logo span {
@@ -115,14 +129,15 @@
     }
 
     .icon-btn {
-      width: 42px;
-      height: 42px;
+      width: 46px;
+      height: 46px;
       border: 1px solid var(--border);
-      background: white;
+      background: #fff;
       border-radius: 50%;
       display: grid;
       place-items: center;
       cursor: pointer;
+      font-size: 20px;
       transition: .25s;
     }
 
@@ -135,21 +150,29 @@
       display: none;
     }
 
+
     /* ================= HERO ================= */
 
     .hero {
       min-height: 680px;
+
       background:
-        linear-gradient(90deg, rgba(23,18,15,.80), rgba(23,18,15,.18)),
-        url("https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=1800&q=85")
-        center/cover;
+        linear-gradient(
+          90deg,
+          rgba(20,14,10,.82),
+          rgba(20,14,10,.25)
+        ),
+
+        url("https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=1800&q=90")
+        center / cover no-repeat;
+
       display: flex;
       align-items: center;
-      color: white;
+      color: #fff;
     }
 
     .hero-content {
-      max-width: 670px;
+      max-width: 680px;
       padding: 90px 0;
     }
 
@@ -157,7 +180,7 @@
       color: var(--gold-light);
       font-size: 13px;
       text-transform: uppercase;
-      letter-spacing: 3px;
+      letter-spacing: 4px;
       font-weight: 700;
       margin-bottom: 20px;
     }
@@ -166,7 +189,7 @@
       font-family: "Playfair Display", serif;
       font-size: clamp(48px, 7vw, 82px);
       line-height: 1.02;
-      margin-bottom: 24px;
+      margin-bottom: 25px;
     }
 
     .hero h1 span {
@@ -174,63 +197,123 @@
     }
 
     .hero p {
-      max-width: 570px;
-      color: rgba(255,255,255,.82);
+      max-width: 590px;
+      color: rgba(255,255,255,.86);
       font-size: 17px;
-      margin-bottom: 34px;
+      margin-bottom: 32px;
     }
+
+
+    /* ================= BUTTONS ================= */
 
     .hero-buttons {
       display: flex;
+      flex-direction: column;
+      align-items: flex-start;
       gap: 14px;
-      flex-wrap: wrap;
+      width: 100%;
+      max-width: 380px;
     }
 
     .btn {
+      min-height: 54px;
+      padding: 0 26px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      min-height: 50px;
-      padding: 0 25px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      font-weight: 700;
+      gap: 9px;
+
       font-size: 14px;
+      font-weight: 700;
+
       cursor: pointer;
       transition: .3s;
     }
 
     .btn-primary {
       background: var(--gold);
-      color: white;
+      color: #fff;
+      width: 100%;
     }
 
     .btn-primary:hover {
-      background: #9e7338;
-      transform: translateY(-2px);
+      background: #a9792e;
+      transform: translateY(-3px);
     }
 
     .btn-light {
-      background: white;
+      background: #fff;
       color: var(--dark);
+      width: 100%;
     }
 
     .btn-light:hover {
-      background: #f4eee8;
-      transform: translateY(-2px);
+      background: #f3eee8;
+      transform: translateY(-3px);
     }
+
+
+    /* ================= TELEGRAM HERO BUTTON ================= */
+
+    .telegram-hero {
+      width: 100%;
+
+      background: var(--telegram);
+      color: #fff;
+
+      border: 0;
+
+      box-shadow:
+        0 12px 30px rgba(34,158,217,.35);
+
+      position: relative;
+      overflow: hidden;
+    }
+
+    .telegram-hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 70%;
+      height: 100%;
+
+      background: rgba(255,255,255,.18);
+
+      transform: skewX(-25deg);
+      transition: .6s;
+    }
+
+    .telegram-hero:hover::before {
+      left: 140%;
+    }
+
+    .telegram-hero:hover {
+      background: var(--telegram-dark);
+      transform: translateY(-4px);
+      box-shadow:
+        0 16px 35px rgba(34,158,217,.45);
+    }
+
+    .telegram-icon {
+      font-size: 20px;
+      line-height: 1;
+    }
+
 
     /* ================= FEATURES ================= */
 
     .features {
       background: var(--dark);
-      color: white;
+      color: #fff;
     }
 
     .feature-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(4,1fr);
     }
 
     .feature {
@@ -258,6 +341,7 @@
       font-size: 12px;
     }
 
+
     /* ================= SECTIONS ================= */
 
     section {
@@ -277,7 +361,7 @@
 
     .section-head h2 {
       font-family: "Playfair Display", serif;
-      font-size: clamp(34px, 5vw, 52px);
+      font-size: clamp(34px,5vw,52px);
       line-height: 1.15;
       margin-bottom: 14px;
     }
@@ -286,11 +370,12 @@
       color: var(--muted);
     }
 
+
     /* ================= CATEGORIES ================= */
 
     .category-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(4,1fr);
       gap: 18px;
     }
 
@@ -299,7 +384,7 @@
       height: 330px;
       overflow: hidden;
       border-radius: var(--radius);
-      color: white;
+      color: #fff;
     }
 
     .category img {
@@ -309,14 +394,19 @@
     }
 
     .category:hover img {
-      transform: scale(1.06);
+      transform: scale(1.07);
     }
 
     .category::after {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(transparent 35%, rgba(0,0,0,.78));
+
+      background:
+        linear-gradient(
+          transparent 30%,
+          rgba(0,0,0,.8)
+        );
     }
 
     .category-content {
@@ -336,6 +426,7 @@
       color: rgba(255,255,255,.8);
     }
 
+
     /* ================= PRODUCTS ================= */
 
     .products-section {
@@ -344,12 +435,12 @@
 
     .product-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3,1fr);
       gap: 24px;
     }
 
     .product-card {
-      background: white;
+      background: #fff;
       border: 1px solid var(--border);
       border-radius: var(--radius);
       overflow: hidden;
@@ -382,7 +473,7 @@
       top: 15px;
       left: 15px;
       background: var(--dark);
-      color: white;
+      color: #fff;
       padding: 6px 11px;
       border-radius: 50px;
       font-size: 11px;
@@ -421,7 +512,7 @@
     .small-btn {
       border: 0;
       background: var(--dark);
-      color: white;
+      color: #fff;
       border-radius: 50px;
       padding: 10px 16px;
       cursor: pointer;
@@ -433,6 +524,7 @@
     .small-btn:hover {
       background: var(--gold);
     }
+
 
     /* ================= STORY ================= */
 
@@ -460,7 +552,7 @@
 
     .story-content h2 {
       font-family: "Playfair Display", serif;
-      font-size: clamp(38px, 5vw, 56px);
+      font-size: clamp(38px,5vw,56px);
       line-height: 1.12;
       margin-bottom: 20px;
     }
@@ -490,9 +582,10 @@
       border-radius: 50%;
       display: grid;
       place-items: center;
-      background: var(--soft);
+      background: #f3ece4;
       color: var(--gold);
     }
+
 
     /* ================= REVIEWS ================= */
 
@@ -502,12 +595,12 @@
 
     .review-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3,1fr);
       gap: 20px;
     }
 
     .review {
-      background: white;
+      background: #fff;
       padding: 30px;
       border-radius: var(--radius);
       border: 1px solid var(--border);
@@ -537,6 +630,7 @@
       font-weight: 400;
     }
 
+
     /* ================= CTA ================= */
 
     .cta {
@@ -545,18 +639,24 @@
 
     .cta-box {
       background:
-        linear-gradient(100deg, rgba(23,18,15,.92), rgba(23,18,15,.55)),
-        url("https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=1600&q=85")
-        center/cover;
+        linear-gradient(
+          100deg,
+          rgba(23,18,15,.92),
+          rgba(23,18,15,.55)
+        ),
+
+        url("https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=1600&q=90")
+        center / cover;
+
       border-radius: 30px;
       padding: 80px 50px;
       text-align: center;
-      color: white;
+      color: #fff;
     }
 
     .cta-box h2 {
       font-family: "Playfair Display", serif;
-      font-size: clamp(35px, 5vw, 55px);
+      font-size: clamp(35px,5vw,55px);
       margin-bottom: 12px;
     }
 
@@ -565,6 +665,12 @@
       max-width: 550px;
       margin: 0 auto 28px;
     }
+
+    .cta-box .btn {
+      width: auto;
+      min-width: 210px;
+    }
+
 
     /* ================= NEWSLETTER ================= */
 
@@ -593,7 +699,7 @@
 
     .newsletter-form {
       display: flex;
-      width: min(440px, 100%);
+      width: min(440px,100%);
       border: 1px solid var(--border);
       border-radius: 50px;
       padding: 5px;
@@ -605,14 +711,15 @@
       border: 0;
       outline: 0;
       padding: 0 17px;
-      font: inherit;
+      font-size: 14px;
     }
+
 
     /* ================= FOOTER ================= */
 
     footer {
       background: var(--dark);
-      color: white;
+      color: #fff;
       padding: 65px 0 25px;
     }
 
@@ -644,7 +751,7 @@
     }
 
     .footer-links a:hover {
-      color: white;
+      color: #fff;
     }
 
     .copyright {
@@ -652,35 +759,48 @@
       padding-top: 22px;
       color: #817a75;
       font-size: 12px;
+
       display: flex;
       justify-content: space-between;
       gap: 20px;
     }
 
-    /* ================= TELEGRAM ================= */
 
-    .telegram {
+    /* ================= FLOATING TELEGRAM ================= */
+
+    .telegram-floating {
       position: fixed;
-      right: 22px;
-      bottom: 22px;
+      right: 20px;
+      bottom: 20px;
+
       width: 60px;
       height: 60px;
+
       border-radius: 50%;
+
       display: grid;
       place-items: center;
-      background: #229ED9;
-      color: white;
-      font-size: 28px;
-      box-shadow: 0 12px 30px rgba(0,0,0,.22);
+
+      background: var(--telegram);
+      color: #fff;
+
+      font-size: 27px;
+
+      box-shadow:
+        0 12px 30px rgba(0,0,0,.25);
+
       z-index: 999;
+
       transition: .25s;
     }
 
-    .telegram:hover {
+    .telegram-floating:hover {
       transform: translateY(-5px) scale(1.05);
+      background: var(--telegram-dark);
     }
 
-    /* ================= RESPONSIVE ================= */
+
+    /* ================= MOBILE ================= */
 
     @media (max-width: 900px) {
 
@@ -688,12 +808,19 @@
         position: absolute;
         top: 78px;
         left: 0;
+
         width: 100%;
-        background: white;
+
+        background: #fff;
+
         flex-direction: column;
+
         padding: 25px;
+
         gap: 20px;
+
         border-bottom: 1px solid var(--border);
+
         display: none;
       }
 
@@ -706,11 +833,11 @@
       }
 
       .category-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2,1fr);
       }
 
       .feature-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2,1fr);
       }
 
       .feature:nth-child(2) {
@@ -740,14 +867,28 @@
       }
     }
 
+
     @media (max-width: 650px) {
 
       section {
         padding: 65px 0;
       }
 
+      .nav {
+        height: 72px;
+      }
+
+      .logo {
+        font-size: 22px;
+      }
+
       .hero {
-        min-height: 620px;
+        min-height: 720px;
+        background-position: center;
+      }
+
+      .hero-content {
+        padding: 70px 0;
       }
 
       .hero h1 {
@@ -755,6 +896,16 @@
       }
 
       .hero p {
+        font-size: 15px;
+        line-height: 1.7;
+      }
+
+      .hero-buttons {
+        max-width: 100%;
+      }
+
+      .hero-buttons .btn {
+        min-height: 58px;
         font-size: 15px;
       }
 
@@ -780,6 +931,10 @@
         padding: 60px 22px;
       }
 
+      .cta-box .btn {
+        width: 100%;
+      }
+
       .footer-grid {
         grid-template-columns: 1fr;
       }
@@ -787,11 +942,21 @@
       .copyright {
         flex-direction: column;
       }
+
+      .telegram-floating {
+        width: 56px;
+        height: 56px;
+        right: 16px;
+        bottom: 16px;
+      }
     }
+
   </style>
 </head>
 
+
 <body>
+
 
   <!-- ================= HEADER ================= -->
 
@@ -803,13 +968,31 @@
         LUXE <span>HAMPERS</span>
       </a>
 
+
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#categories">Categories</a></li>
-        <li><a href="#shop">Shop</a></li>
-        <li><a href="#about">Our Story</a></li>
-        <li><a href="#reviews">Reviews</a></li>
+
+        <li>
+          <a href="#home">Home</a>
+        </li>
+
+        <li>
+          <a href="#categories">Categories</a>
+        </li>
+
+        <li>
+          <a href="#shop">Shop</a>
+        </li>
+
+        <li>
+          <a href="#about">Our Story</a>
+        </li>
+
+        <li>
+          <a href="#reviews">Reviews</a>
+        </li>
+
       </ul>
+
 
       <div class="nav-actions">
 
@@ -822,6 +1005,7 @@
         >
           ✈
         </a>
+
 
         <button
           class="icon-btn menu-btn"
@@ -838,6 +1022,7 @@
   </header>
 
 
+
   <!-- ================= HERO ================= -->
 
   <main>
@@ -852,10 +1037,12 @@
             Curated With Love
           </div>
 
+
           <h1>
             Gifts That Make
             <span>Moments Memorable.</span>
           </h1>
+
 
           <p>
             Thoughtfully curated premium hampers for the
@@ -863,15 +1050,50 @@
             packed, personally chosen and delivered with love.
           </p>
 
+
+          <!-- ================= BUTTONS ================= -->
+
           <div class="hero-buttons">
 
-            <a href="#shop" class="btn btn-primary">
+
+            <!-- TELEGRAM BUTTON
+                 YAHI WALA WHITE MARK KIYA THA -->
+
+            <a
+              href="https://t.me/best_hamper_Gifts"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn telegram-hero"
+            >
+
+              <span class="telegram-icon">
+                ✈️
+              </span>
+
+              Order on Telegram
+
+            </a>
+
+
+            <!-- EXPLORE -->
+
+            <a
+              href="#shop"
+              class="btn btn-primary"
+            >
               Explore Hampers →
             </a>
 
-            <a href="#categories" class="btn btn-light">
+
+            <!-- COLLECTION -->
+
+            <a
+              href="#categories"
+              class="btn btn-light"
+            >
               View Collections
             </a>
+
 
           </div>
 
@@ -880,6 +1102,7 @@
       </div>
 
     </section>
+
 
 
     <!-- ================= FEATURES ================= -->
@@ -888,140 +1111,32 @@
 
       <div class="container feature-grid">
 
-        <div class="feature">
-          <div class="feature-icon">🎁</div>
-          <h3>Premium Packaging</h3>
-          <p>Beautifully packed gifts</p>
-        </div>
 
         <div class="feature">
-          <div class="feature-icon">✨</div>
-          <h3>Curated With Love</h3>
-          <p>Thoughtfully selected items</p>
-        </div>
 
-        <div class="feature">
-          <div class="feature-icon">🚚</div>
-          <h3>Fast Delivery</h3>
-          <p>Delivered with care</p>
-        </div>
-
-        <div class="feature">
-          <div class="feature-icon">💝</div>
-          <h3>Custom Hampers</h3>
-          <p>Make it truly personal</p>
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <!-- ================= CATEGORIES ================= -->
-
-    <section id="categories">
-
-      <div class="container">
-
-        <div class="section-head">
-
-          <div class="eyebrow">
-            Shop By Occasion
+          <div class="feature-icon">
+            🎁
           </div>
 
-          <h2>
-            Find the perfect gift
-            for every moment.
-          </h2>
+          <h3>
+            Premium Packaging
+          </h3>
 
           <p>
-            From celebrations to simple “thinking of you”
-            moments, discover a hamper made for it.
+            Beautifully packed gifts
           </p>
 
         </div>
 
 
-        <div class="category-grid">
+        <div class="feature">
 
-          <a href="#shop" class="category">
-
-            <img
-              src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=900&q=80"
-              alt="Birthday Hampers"
-            >
-
-            <div class="category-content">
-              <h3>Birthday</h3>
-              <p>Make their day unforgettable</p>
-            </div>
-
-          </a>
-
-
-          <a href="#shop" class="category">
-
-            <img
-              src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=900&q=80"
-              alt="Anniversary Hampers"
-            >
-
-            <div class="category-content">
-              <h3>Anniversary</h3>
-              <p>Celebrate your beautiful journey</p>
-            </div>
-
-          </a>
-
-
-          <a href="#shop" class="category">
-
-            <img
-              src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80"
-              alt="Luxury Hampers"
-            >
-
-            <div class="category-content">
-              <h3>Luxury</h3>
-              <p>For moments worth celebrating</p>
-            </div>
-
-          </a>
-
-
-          <a href="#shop" class="category">
-
-            <img
-              src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
-              alt="Personalized Hampers"
-            >
-
-            <div class="category-content">
-              <h3>Personalized</h3>
-              <p>Create something truly special</p>
-            </div>
-
-          </a>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- ================= PRODUCTS ================= -->
-
-    <section class="products-section" id="shop">
-
-      <div class="container">
-
-        <div class="section-head">
-
-          <div class="eyebrow">
-            Our Collection
+          <div class="feature-icon">
+            ✨
           </div>
 
-          <h2>
-            Bestselling Hampers
+          <h3>
+            Curated With Love
+          </h3>
+
          
